@@ -9,9 +9,9 @@
 // @match        https://twitter.com/*
 // @icon         https://x.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/x-thread-export-userscript
-// @supportURL   https://github.com/chirag127/x-thread-export-userscript/issues
-// @downloadURL  https://github.com/chirag127/x-thread-export-userscript/raw/main/x-thread-export-userscript.user.js
-// @updateURL    https://github.com/chirag127/x-thread-export-userscript/raw/main/x-thread-export-userscript.user.js
+// @supportURL  https://github.com/chirag127/x-thread-export-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/x-thread-export-userscript/main/x-thread-export.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/x-thread-export-userscript/main/x-thread-export.user.js
 // @grant        none
 // @noframes
 // @run-at       document-idle
