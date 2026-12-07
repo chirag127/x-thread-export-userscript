@@ -21,7 +21,27 @@ Read the shared **[userscript install guide](https://github.com/chirag127/usersc
 3. Press **Scan thread** and review the preview - the root post is highlighted.
 4. Press **Export Markdown**, **Export JSON**, or **Copy list**.
 
-Everything runs in a floating panel: drag it by the header, resize from the corner, collapse it to a chip. The dry run always comes first; exactly one confirm starts the work.
+Everything runs in a floating panel: drag it by the header, resize from the corner, collapse it to a chip. The scan is a read-only preview; nothing is written until you press an export button.
+
+## Configuration
+
+Panel options are saved in `localStorage` under `xte.settings.v1`:
+
+- `ancestors` (default on): walk parents up to the root.
+- `replies` (default on): fetch the conversation replies.
+- `media` (default on): keep media URLs.
+- `maxTweets` (default 400, clamped to 1-2000).
+
+## Test
+
+There is no test suite. Check syntax with `node --check x-thread-export.user.js`, then test manually on a short thread on x.com.
+
+## Project layout
+
+- `x-thread-export.user.js` - the product (single IIFE, no build).
+- `x-thread-export-userscript.user.js` - byte-identical copy of the product.
+- `AGENTS.md` - agent rules.
+- `okf/` - knowledge bundle ([index](okf/index.md)).
 
 ## Limits
 
