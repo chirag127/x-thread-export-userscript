@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         X Thread Export
 // @namespace    https://github.com/chirag127
-// @version      1.0.0
+// @version      1.0.1
 // @description  Walk any X thread from a single tweet URL, preview every post, then export author/text/time/media URLs as clean Markdown and JSON using the page's own session.
 // @author       chirag127
 // @license      MIT

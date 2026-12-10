@@ -21,7 +21,9 @@ Healthy output:
 SYNTAX_OK
 ```
 
-## Copies in sync (verified 2026-12-07)
+## Copies in sync (verified 2026-12-10)
+
+The shim must stay byte-identical to the product until it is removed.
 
 ```bash
 cmp x-thread-export.user.js x-thread-export-userscript.user.js && echo SAME

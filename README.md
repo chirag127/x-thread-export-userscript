@@ -39,7 +39,7 @@ There is no test suite. Check syntax with `node --check x-thread-export.user.js`
 ## Project layout
 
 - `x-thread-export.user.js` - the product (single IIFE, no build).
-- `x-thread-export-userscript.user.js` - byte-identical copy of the product.
+- `x-thread-export-userscript.user.js` - migration shim, byte-identical to the product. Installs made before 2026-12-04 still check this old URL; version 1.0.1 moves them to `x-thread-export.user.js`. Do not edit it separately, and remove it only after the migration window (see [decisions](okf/decisions.md)).
 - `AGENTS.md` - agent rules.
 - `okf/` - knowledge bundle ([index](okf/index.md)).
 
@@ -58,7 +58,7 @@ The script acts with your own signed-in session against your own account. It is 
 
 ## Documentation
 
-See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
+See the [migration documentation](https://github.com/chirag127/userscripts/blob/main/docs/migration.md) for source provenance, installation migration, and verification commands.
 
 ## License
 
